@@ -1,3 +1,7 @@
 personne(pk_personne, prenom, nom, genre, date_naissance, nationalite, profession_anterieure, nbr_vol, age_recrutement, temps_espace, formation, mission, statut)
 
-agence(
+agence(pk_agence, nom, fk_lieu)
+
+lieu(pk_lieu, pays)
+
+organisation(pk_organisation, nom, type, fk_lieu)
