@@ -5,3 +5,5 @@ agence(pk_agence, nom, fk_lieu)
 lieu(pk_lieu, pays)
 
 organisation(pk_organisation, nom, type, fk_lieu)
+
+mission(pk_mission, nom, type, duree)
