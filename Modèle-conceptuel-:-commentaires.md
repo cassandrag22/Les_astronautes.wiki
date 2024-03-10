@@ -16,3 +16,9 @@ Regroupe tous les types d'organisations ou d'institutions
 
 ## Mission
 Regroupe tous les types de missions ainsi que leur durée
+
+## Formation 
+Regroupe toutes les formations des astronautes 
+
+## Profession
+Regroupe toutes les professions (actuelles et antérieures) des astronautes
