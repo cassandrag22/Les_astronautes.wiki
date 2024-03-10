@@ -28,6 +28,11 @@
 * Type
 * Siège
 
+## Missions
+* Nom
+* Type
+* Durée
+
 ## Relations entre objets 
 
 * personne est née en lieu
