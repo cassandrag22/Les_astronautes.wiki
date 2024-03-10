@@ -1,4 +1,4 @@
-personne(pk_personne, prenom, nom, genre, date_naissance, nationalite, profession_anterieure, nbr_vol, age_recrutement, temps_espace, formation, fk_mission, statut)
+personne(pk_personne, prenom, nom, genre, date_naissance, lieu_naissance nationalite, profession_anterieure, nbr_vol, age_recrutement, age_1er_vol temps_espace, fk_formation, fk_mission, statut, grade)
 
 agence(pk_agence, nom, fk_lieu)
 
@@ -6,4 +6,8 @@ lieu(pk_lieu, pays)
 
 organisation(pk_organisation, nom, type, fk_lieu)
 
-mission(pk_mission, nom, type, duree)
+mission(pk_mission, nom, type, date_debut, date_fin, objectif)
+
+formation(pk_formation, domaine, institution, date_debut, date_fin)
+
+profession(pk_profession, poste, organisation, date_debut, date_fin)
