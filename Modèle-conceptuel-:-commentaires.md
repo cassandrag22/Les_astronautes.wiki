@@ -14,5 +14,5 @@ Regroupe tous les lieux
 ## Organisation
 Regroupe tous les types d'organisations ou d'institutions 
 
-## Missions
+## Mission
 Regroupe tous les types de missions ainsi que leur durée
