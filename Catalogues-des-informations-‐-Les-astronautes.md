@@ -4,14 +4,17 @@
 * Prénom 
 * Genre
 * Date de naissance 
+* Lieu de naissance 
 * Nationalité
 * Profession antérieure
 * Nombre de vols 
 * Age lors du recrutement 
+* Age lors du 1er vol
 * Durée totale dans l'espace 
 * Formation 
 * Missions 
 * Statut
+* Grade
 
 ## Agence 
 
@@ -31,7 +34,21 @@
 ## Mission
 * Nom
 * Type
-* Durée
+* Date de début
+* Date de fin
+* Objectif 
+
+## Formation 
+* Domaine de formation
+* Institution
+* Date de début 
+* Date de fin 
+
+## Profession 
+* Poste occupé 
+* Organisation / institution 
+* Date de début 
+* Date de fin 
 
 ## Relations entre objets 
 
@@ -42,4 +59,6 @@
 * personne a fait ses études à organisation 
 * personne travaille pour organisation 
 * personne a travaillé pour organisation 
+* personne peut participer à une ou plusieurs missions 
+* Une mission peut être effectuée par une ou plusieurs personnes 
 
