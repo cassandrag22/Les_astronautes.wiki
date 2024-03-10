@@ -28,7 +28,7 @@
 * Type
 * Siège
 
-## Missions
+## Mission
 * Nom
 * Type
 * Durée
