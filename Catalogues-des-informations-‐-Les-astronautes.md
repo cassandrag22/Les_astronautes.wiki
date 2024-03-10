@@ -1,4 +1,4 @@
-# Personne 
+## Personne 
 
 * Nom
 * Prénom 
@@ -13,22 +13,22 @@
 * Missions 
 * Statut
 
-# Agence 
+## Agence 
 
 * Nom 
 * Siège social 
 
-# Lieu
+## Lieu
 
 * Nom du pays
 
-# Organisation 
+## Organisation 
 
 * Nom
 * Type
 * Siège
 
-# Relations entre objets 
+## Relations entre objets 
 
 * personne est née en lieu
 * personne a été recrutée par agence
