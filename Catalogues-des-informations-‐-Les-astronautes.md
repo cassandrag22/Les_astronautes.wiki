@@ -56,9 +56,10 @@
 * personne a été recrutée par agence
 * agence se trouve à lieu
 * organisation se trouve à lieu
-* personne a fait ses études à organisation 
+* personne a fait formation 
 * personne travaille pour organisation 
 * personne a travaillé pour organisation 
+* personne est profession
 * personne peut participer à une ou plusieurs missions 
 * Une mission peut être effectuée par une ou plusieurs personnes 
 
