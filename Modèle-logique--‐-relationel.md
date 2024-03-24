@@ -8,6 +8,10 @@ organisation(pk_organisation, nom, type, fk_lieu)
 
 mission(pk_mission, nom, type, date_debut, date_fin, objectif)
 
-formation(pk_formation, domaine, institution, date_debut, date_fin)
+formation(pk_formation, domaine, fk_organisation, date_debut, date_fin)
 
-profession(pk_profession, poste, organisation, date_debut, date_fin)
+profession(pk_profession, poste, organisation)
+
+exerce(pk_exerce, date_debut, date_fin, fk_personne, fk_profession)
+
+participation(pk_participation, date_debut, date_fin, fk_personne, fk_mission)
