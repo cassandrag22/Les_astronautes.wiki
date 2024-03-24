@@ -28,3 +28,6 @@ Relation entre la table personne et profession
 
 ## Participation 
 Relation entre la table personne et mission 
+
+## a fait 
+Relation entre la table personne et formation
