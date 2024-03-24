@@ -9,3 +9,7 @@
 * Nombre de vol 
 * Est-ce que le parcours professionnel à un impact sur le nombre de vol effectué ? 
 * Est-ce que l'âge lors du recrutement à un impact sur le nombre de vol effectué ? 
+* Est-ce que l'agence à un impact sur le nombre de vol effectué ? 
+* Est-ce que le parcours professionnel à un impact sur le temps dans l'espace ? 
+* Est-ce que l'âge lors du recrutement à un impact sur le temps dans l'espace ? 
+* Est-ce que l'agence à un impact sur le temps dans l'espace ? 
