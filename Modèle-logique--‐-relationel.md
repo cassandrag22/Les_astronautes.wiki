@@ -2,7 +2,7 @@ personne(pk_personne, prenom, nom, genre, date_naissance, fk_lieu_naissance, nat
 
 agence(pk_agence, nom, fk_lieu, definition)
 
-lieu(pk_lieu, pays, longitude, latitude, definition)
+lieu(pk_lieu, pays, longitude, latitude, ville, definition)
 
 organisation(pk_organisation, nom, type, fk_lieu, definition)
 
