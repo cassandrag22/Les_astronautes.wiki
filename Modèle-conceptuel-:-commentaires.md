@@ -22,3 +22,9 @@ Regroupe toutes les formations des astronautes
 
 ## Profession
 Regroupe toutes les professions (actuelles et antérieures) des astronautes
+
+## Exerce
+Relation entre la table personne et profession 
+
+## Participation 
+Relation entre la table personne et mission 
