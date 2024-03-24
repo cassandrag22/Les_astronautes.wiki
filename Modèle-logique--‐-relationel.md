@@ -10,7 +10,7 @@ mission(pk_mission, nom, type, date_debut, date_fin, objectif)
 
 formation(pk_formation, domaine, fk_organisation, date_debut, date_fin)
 
-profession(pk_profession, poste, organisation)
+profession(pk_profession, poste, organisation,fk_lieu)
 
 exerce(pk_exerce, date_debut, date_fin, fk_personne, fk_profession)
 
