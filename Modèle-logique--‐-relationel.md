@@ -1,4 +1,4 @@
-personne(pk_personne, prenom, nom, genre, date_naissance, fk_lieu_naissance, nationalite, profession_anterieure, nbr_vol, age_recrutement, age_1er_vol temps_espace, fk_formation, fk_mission, statut, grade, fk_agence, definition)
+personne(pk_personne, prenom, nom, genre, date_naissance, fk_lieu_naissance, nationalite, profession_anterieure, nbr_vol, age_recrutement, age_1er_vol, temps_espace, fk_formation, fk_mission, statut, grade, fk_agence, definition)
 
 agence(pk_agence, nom, fk_lieu, definition)
 
