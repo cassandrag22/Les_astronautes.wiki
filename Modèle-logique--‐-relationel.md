@@ -15,3 +15,5 @@ profession(pk_profession, poste, organisation,fk_lieu)
 exerce(pk_exerce, date_debut, date_fin, fk_personne, fk_profession)
 
 participation(pk_participation, date_debut, date_fin, fk_personne, fk_mission)
+
+a_fait(date_debut, date_fin, fk_personne, fk_formation)
