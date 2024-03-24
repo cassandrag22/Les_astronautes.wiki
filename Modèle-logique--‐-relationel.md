@@ -2,7 +2,7 @@ personne(pk_personne, prenom, nom, genre, date_naissance, fk_lieu_naissance nati
 
 agence(pk_agence, nom, fk_lieu)
 
-lieu(pk_lieu, pays)
+lieu(pk_lieu, pays, longitude, latitude)
 
 organisation(pk_organisation, nom, type, fk_lieu)
 
