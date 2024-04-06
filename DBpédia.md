@@ -14,7 +14,7 @@ Résultat : Il ne me sort qu'un tableau vide
 `PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 
-SELECT ?s
+SELECT DISTINCT ?s
 WHERE {
    ?s rdf:type dbo:Person ;
       dbo:occupation ?occupation .
