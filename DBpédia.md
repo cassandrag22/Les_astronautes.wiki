@@ -6,3 +6,5 @@ WHERE {
               dbo:nationality ?nationalité .
 }
 LIMIT 100`
+
+Résultats : Il ne me sort qu'un tableau vide
