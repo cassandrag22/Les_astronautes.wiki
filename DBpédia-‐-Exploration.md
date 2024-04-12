@@ -1,5 +1,5 @@
 ### Premier code 
-´´´PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbr: <http://dbpedia.org/resource/>
 
 PREFIX dbo: <http://dbpedia.org/ontology/>
 
@@ -13,6 +13,6 @@ WHERE { ?thing_1 dbo:occupation dbr:Astronaut .
 
                }
     
-  }´´´
+  }
 
 
