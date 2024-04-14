@@ -43,8 +43,7 @@ Liste : List_of_cosmonauts
  LIMIT 10
 
 Effectif de la population (cosmonautes) 
-
-Effectif : 185 
+* Effectif : 185 
 
  PREFIX dbr: <http://dbpedia.org/resource/>
  PREFIX dbo: <http://dbpedia.org/ontology/>
@@ -67,6 +66,5 @@ Propriétés sortantes et effectifs
  GROUP BY ?p1
  ORDER BY DESC(?eff)
 
-http://dbpedia.org/property/birthDate => 181
-
-http://dbpedia.org/ontology/birthDate => 180
+* http://dbpedia.org/property/birthDate => 181
+* http://dbpedia.org/ontology/birthDate => 180
