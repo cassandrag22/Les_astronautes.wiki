@@ -103,12 +103,12 @@ Alternative avec |
 
 Astronautes, Cosmonautes et Fighter_pilot
 
-PREFIX dbr: <http://dbpedia.org/resource/>
-PREFIX dbp: <http://dbpedia.org/property/>
-PREFIX dbo: <http://dbpedia.org/ontology/>
-SELECT DISTINCT ?o1 ?birthDate ?birthYear
-WHERE { 
-{
+ PREFIX dbr: <http://dbpedia.org/resource/>
+ PREFIX dbp: <http://dbpedia.org/property/>
+ PREFIX dbo: <http://dbpedia.org/ontology/>
+ SELECT DISTINCT ?o1 ?birthDate ?birthYear
+ WHERE { 
+ {
   {dbr:List_of_astronauts_by_year_of_selection ?p ?o1.}
   UNION
         {?o1 ?p dbr:Astronauts.}
@@ -116,24 +116,23 @@ WHERE {
         {?o1 ?p dbr:cosmonauts.}
   UNION
         {?o1 ?p dbr:Fighter_pilot.}
-
-}
-?o1 a dbo:Person;
+ }
+ ?o1 a dbo:Person;
   dbp:birthDate | dbo:birthDate ?birthDate.
-BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
-FILTER ( (?birthYear >= 1800
+ BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+ FILTER ( (?birthYear >= 1800
   #          && ?birthYear < 2020 
             ) ) 
       }
-ORDER BY ?birthYear
+ ORDER BY ?birthYear
 
-* Effectif : 1096 
+* Effectif : 900 
 
-PREFIX dbr: <http://dbpedia.org/resource/>
-PREFIX dbp: <http://dbpedia.org/property/>
-PREFIX dbo: <http://dbpedia.org/ontology/>
-SELECT (COUNT(*) as ?effectif)
-WHERE {
+ PREFIX dbr: <http://dbpedia.org/resource/>
+ PREFIX dbp: <http://dbpedia.org/property/>
+ PREFIX dbo: <http://dbpedia.org/ontology/>
+ SELECT (COUNT(*) as ?effectif)
+ WHERE {
   SELECT DISTINCT ?o1 ?birthDate ?birthYear
   WHERE { 
     {
@@ -144,14 +143,12 @@ WHERE {
         {?o1 ?p dbr:cosmonauts.}
   UNION
         {?o1 ?p dbr:Fighter_pilot.}
-
     }
     ?o1 a dbo:Person;
       dbp:birthDate | dbo:birthDate ?birthDate.
     BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
     FILTER ( (?birthYear >= 1800
        #         && ?birthYear < 2020 
-                
                 ) ) 
           }
   }
