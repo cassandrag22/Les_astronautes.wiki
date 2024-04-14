@@ -31,7 +31,29 @@ Occupation : Fighter_pilot
               }
       }
 
-Liste : List_of_cosmonauts
+Liste : list_of_astronauts_by_year_of_selection 
+
+ PREFIX dbr: <http://dbpedia.org/resource/>
+ PREFIX dbo: <http://dbpedia.org/ontology/>
+ SELECT DISTINCT ?p ?o1 
+ WHERE { 
+  dbr:List_of_astronauts_by_year_of_selection ?p ?o1 .
+  ?o1 a dbo:Person .
+  }
+
+Effectif de la population astronauts_by_year_of_selection 
+* Effectif : 534
+
+ PREFIX dbr: <http://dbpedia.org/resource/>
+ PREFIX dbo: <http://dbpedia.org/ontology/>
+ SELECT (COUNT(*) as ?eff)
+ WHERE { 
+ dbr:List_of_astronauts_by_year_of_selection ?p ?o1.
+ ?o1 a dbo:Person.
+  }
+
+
+Liste : List_of_cosmonauts 
 
  PREFIX dbr: <http://dbpedia.org/resource/>
  PREFIX dbo: <http://dbpedia.org/ontology/>
