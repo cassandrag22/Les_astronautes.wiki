@@ -1,4 +1,4 @@
-#Premier code 
+Occupation : Astronaut
 
  PREFIX dbr: <http://dbpedia.org/resource/>
  PREFIX dbo: <http://dbpedia.org/ontology/>
@@ -8,3 +8,37 @@
               ?thing_1 dbo:birthYear ?birthDate .
               }
       }
+
+Occupation : Cosmonaut
+
+ PREFIX dbr: <http://dbpedia.org/resource/>
+ PREFIX dbo: <http://dbpedia.org/ontology/>
+ SELECT DISTINCT ?thing_1 ?birthDate
+ WHERE { ?thing_1 dbo:occupation dbr:Cosmonaut.
+    OPTIONAL { 
+              ?thing_1 dbo:birthYear ?birthDate .
+              }
+      }
+
+Occupation : Fighter_pilot 
+
+ PREFIX dbr: <http://dbpedia.org/resource/>
+ PREFIX dbo: <http://dbpedia.org/ontology/>
+ SELECT DISTINCT ?thing_1 ?birthDate
+ WHERE { ?thing_1 dbo:occupation dbr:Fighter_pilot .
+    OPTIONAL { 
+              ?thing_1 dbo:birthYear ?birthDate .
+              }
+      }
+
+Liste : List_of_cosmonauts
+
+ PREFIX dbr: <http://dbpedia.org/resource/>
+ PREFIX dbo: <http://dbpedia.org/ontology/>
+ SELECT DISTINCT ?p ?o1 
+ WHERE { 
+  dbr:List_of_cosmonauts ?p ?o1.
+  ?o1 a dbo:Person.
+  }
+ LIMIT 10
+
