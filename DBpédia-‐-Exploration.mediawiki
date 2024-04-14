@@ -20,16 +20,9 @@ Occupation : Cosmonaut
               }
       }
 
-Occupation : Fighter_pilot 
+Occupation : Commercial_astronauts 
 
- PREFIX dbr: <http://dbpedia.org/resource/>
- PREFIX dbo: <http://dbpedia.org/ontology/>
- SELECT DISTINCT ?thing_1 ?birthDate
- WHERE { ?thing_1 dbo:occupation dbr:Fighter_pilot .
-    OPTIONAL { 
-              ?thing_1 dbo:birthYear ?birthDate .
-              }
-      }
+Ajouter ou non ? 
 
 Liste : list_of_astronauts_by_year_of_selection 
 
@@ -114,8 +107,6 @@ Astronautes, Cosmonautes et Fighter_pilot
         {?o1 ?p dbr:Astronauts.}
   UNION
         {?o1 ?p dbr:cosmonauts.}
-  UNION
-        {?o1 ?p dbr:Fighter_pilot.}
  }
  ?o1 a dbo:Person;
   dbp:birthDate | dbo:birthDate ?birthDate.
@@ -126,7 +117,7 @@ Astronautes, Cosmonautes et Fighter_pilot
       }
  ORDER BY ?birthYear
 
-* Effectif : 900 
+* Effectif : 506 
 
  PREFIX dbr: <http://dbpedia.org/resource/>
  PREFIX dbp: <http://dbpedia.org/property/>
@@ -141,8 +132,6 @@ Astronautes, Cosmonautes et Fighter_pilot
         {?o1 ?p dbr:Astronauts.}
   UNION
         {?o1 ?p dbr:cosmonauts.}
-  UNION
-        {?o1 ?p dbr:Fighter_pilot.}
     }
     ?o1 a dbo:Person;
       dbp:birthDate | dbo:birthDate ?birthDate.
