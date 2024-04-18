@@ -1,6 +1,7 @@
 ## Occupation : Astronaut
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT DISTINCT ?thing_1 ?birthDate
 WHERE { ?thing_1 dbo:occupation dbr:Astronaut .
@@ -8,18 +9,21 @@ WHERE { ?thing_1 dbo:occupation dbr:Astronaut .
               ?thing_1 dbo:birthYear ?birthDate .
               }
       }
+```
 
 
 ## Occupation : Cosmonaut
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT DISTINCT ?thing_1 ?birthDate
 WHERE { ?thing_1 dbo:occupation dbr:Cosmonaut.
     OPTIONAL { 
               ?thing_1 dbo:birthYear ?birthDate .
               }
-      }```
+      }
+```
 
 ## Occupation : Commercial_astronauts 
 
@@ -27,28 +31,33 @@ Ajouter ou non ?
 
 ## Liste : list_of_astronauts_by_year_of_selection 
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT DISTINCT ?p ?o1 
 WHERE { 
   dbr:List_of_astronauts_by_year_of_selection ?p ?o1 .
   ?o1 a dbo:Person .
-  }```
+  }
+```
 
 ## Effectif de la population astronauts_by_year_of_selection 
 * Effectif : 534
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT (COUNT(*) as ?eff)
 WHERE { 
  dbr:List_of_astronauts_by_year_of_selection ?p ?o1.
  ?o1 a dbo:Person.
-  }```
+  }
+```
 
 ## Propriétés sortantes et effectifs 
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT ?p1 (COUNT(*) as ?eff)
 WHERE { 
@@ -57,12 +66,14 @@ WHERE {
     ?p1 ?o2.
   }
  GROUP BY ?p1
- ORDER BY DESC(?eff)```
+ ORDER BY DESC(?eff)
+```
 
 * http://dbpedia.org/property/birthDate => 491
 * http://dbpedia.org/ontology/birthDate => 481
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT (COUNT(*) as ?eff)
@@ -74,13 +85,15 @@ WHERE {
  FILTER ( (?birthYear >= 1800
  #            && ?birthYear < 2020
  ) ) 
-      }```
+      }
+```
 
 * Effectif : 487
 
 ## Alternative avec | 
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT DISTINCT ?o1 ?birthDate ?birthYear
@@ -93,11 +106,13 @@ WHERE {
   #          && ?birthYear < 2020 
             ) ) 
       }
- ORDER BY ?birthYear```
+ ORDER BY ?birthYear
+```
 
 ## Astronautes, Cosmonautes 
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT DISTINCT ?o1 ?birthDate ?birthYear
@@ -116,11 +131,13 @@ WHERE {
   #          && ?birthYear < 2020 
             ) ) 
       }
- ORDER BY ?birthYear```
+ ORDER BY ?birthYear
+```
 
 * Effectif : 506 
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT (COUNT(*) as ?effectif)
@@ -141,11 +158,13 @@ WHERE {
        #         && ?birthYear < 2020 
                 ) ) 
           }
-  }```
+  }
+```
 
 ## Même effectif avec les labels 
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT (COUNT(*) as ?effectif)
@@ -168,11 +187,13 @@ WHERE {
               )
                 && LANG(?label) = 'en') 
           }
-  }```
+  }
+```
 
 ## Liste des propriétés sortantes 
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT ?p1 (COUNT(*) as ?eff)
 WHERE { 
@@ -190,11 +211,13 @@ WHERE {
  FILTER ( (?birthYear >= 1800  )) 
   }
  GROUP BY ?p1
- ORDER BY DESC(?eff)```
+ ORDER BY DESC(?eff)
+```
 
 ## Liste des propriétés entrantes 
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT ?p1 (COUNT(*) as ?eff)
 WHERE { 
@@ -212,11 +235,13 @@ WHERE {
  FILTER ( (?birthYear >= 1800  )) 
   }
  GROUP BY ?p1
- ORDER BY DESC(?eff)```
+ ORDER BY DESC(?eff)
+```
 
 ## Liste des astronautes, cosmonautes 
 
-```PREFIX dbr: <http://dbpedia.org/resource/>
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 SELECT DISTINCT ?o1  (str(?label) as ?name) ?birthYear
@@ -240,4 +265,5 @@ WHERE {
               && LANG(?label) = 'en') 
         }
  }
- ORDER BY ?birthYear```
+ ORDER BY ?birthYear
+```
