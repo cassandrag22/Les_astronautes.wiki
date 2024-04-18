@@ -23,7 +23,6 @@ WHERE {
     dbp:birthDate | dbo:birthDate ?birthDate;
     dbp:nationality | dbo:nationality ?target.
     BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
-    FILTER ( (?birthYear >= 1800   && ?birthYear < 2020 )  && !isIRI(?target) && strlen(STR(?target)) > 0)
         }
 ORDER BY ?birthYear
 }
@@ -52,8 +51,9 @@ WHERE {
     dbp:birthDate | dbo:birthDate ?birthDate;
     dbp:mission | dbo:mission ?target.
     BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
-    FILTER ( (?birthYear >= 1800   && ?birthYear < 2020 )  && !isIRI(?target) && strlen(STR(?target)) > 0)
         }
 ORDER BY ?birthYear
 }
 ```
+
+## 
