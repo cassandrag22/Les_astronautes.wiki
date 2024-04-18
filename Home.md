@@ -17,3 +17,4 @@ Ce dépôt regroupe toutes les informations concernant les astronautes afin de c
 
 ### Récupération et analyse de données existantes 
 * [DBpédia - Exploration ](https://github.com/cassandrag22/Les_astronautes/wiki/DBp%C3%A9dia-%E2%80%90-Exploration)
+* [Table des propriétés avec notes](https://github.com/cassandrag22/Les_astronautes/wiki/Table-des-propri%C3%A9t%C3%A9s-avec-notes)
