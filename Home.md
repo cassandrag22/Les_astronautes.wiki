@@ -8,3 +8,12 @@ Ce dépôt regroupe toutes les informations concernant les astronautes afin de c
 ### Phase exploratoire 
 * [Questionnements - Problématique](https://github.com/cassandrag22/Les_astronautes/wiki/Questionnements-%E2%80%90-Probl%C3%A9matique)
 * [Liste des astronautes](https://github.com/cassandrag22/Les_astronautes/wiki/Listes-des-astronautes)
+* [Catalogues des informations - Les astronautes](https://github.com/cassandrag22/Les_astronautes/wiki/Catalogues-des-informations-%E2%80%90-Les-astronautes)
+
+### Création de la base de données 
+* [Modèle conceptuel de données : commentaires ](https://github.com/cassandrag22/Les_astronautes/wiki/Mod%C3%A8le-conceptuel-de-donn%C3%A9es-:-commentaires)
+* [Modèle logique - relationel](https://github.com/cassandrag22/Les_astronautes/wiki/Mod%C3%A8le-logique--%E2%80%90-relationel)
+* [Draw. io - Astronautes](https://github.com/cassandrag22/Les_astronautes/wiki/Draw.io-%E2%80%90-Astronautes)
+
+### Récupération et analyse de données existantes 
+* [DBpédia - Exploration ](https://github.com/cassandrag22/Les_astronautes/wiki/DBp%C3%A9dia-%E2%80%90-Exploration)
