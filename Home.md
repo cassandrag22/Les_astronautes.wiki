@@ -12,7 +12,7 @@ Ce dépôt regroupe toutes les informations concernant les astronautes afin de c
 
 ### Création de la base de données 
 * [Modèle conceptuel de données : commentaires ](https://github.com/cassandrag22/Les_astronautes/wiki/Mod%C3%A8le-conceptuel-de-donn%C3%A9es-:-commentaires)
-* [Modèle logique - relationnel](https://github.com/cassandrag22/Les_astronautes/wiki/Mod%C3%A8le-logique--%E2%80%90-relationel)
+* [Modèle logique - relationnel](https://github.com/cassandrag22/Les_astronautes/wiki/Mod%C3%A8le-logique--%E2%80%90-relationnel)
 * [Draw. io - Astronautes](https://github.com/cassandrag22/Les_astronautes/wiki/Draw.io-%E2%80%90-Astronautes)
 
 ### Récupération et analyse de données existantes 
