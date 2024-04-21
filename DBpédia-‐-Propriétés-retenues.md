@@ -8,7 +8,6 @@ PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
 SELECT DISTINCT (?o1 AS ?subject_uri) (STR(?target) AS ?text_value) 
-# (COUNT(*) AS ?effectif) 
 WHERE {
 SELECT DISTINCT ?o1 ?target 
 WHERE { 
@@ -35,8 +34,7 @@ PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
-SELECT DISTINCT (?o1 AS ?subject_uri) (STR(?target) AS ?text_value) 
-# (COUNT(*) AS ?effectif) 
+SELECT DISTINCT (?o1 AS ?subject_uri) (STR(?target) AS ?text_value)  
 WHERE {
 SELECT DISTINCT ?o1 ?target 
 WHERE { 
@@ -64,7 +62,6 @@ PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
 SELECT DISTINCT (?o1 AS ?subject_uri) (STR(?target) AS ?text_value) 
-# (COUNT(*) AS ?effectif) 
 WHERE {
 SELECT DISTINCT ?o1 ?target 
 WHERE { 
@@ -92,7 +89,6 @@ PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
 SELECT DISTINCT (?o1 AS ?subject_uri) (STR(?target) AS ?text_value) 
-# (COUNT(*) AS ?effectif) 
 WHERE {
 SELECT DISTINCT ?o1 ?target 
 WHERE { 
@@ -118,8 +114,7 @@ PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
-SELECT DISTINCT (?o1 AS ?subject_uri) (STR(?target) AS ?text_value) 
-# (COUNT(*) AS ?effectif) 
+SELECT DISTINCT (?o1 AS ?subject_uri) (STR(?target) AS ?text_value)  
 WHERE {
 SELECT DISTINCT ?o1 ?target 
 WHERE { 
@@ -146,7 +141,6 @@ PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
 SELECT DISTINCT (?o1 AS ?subject_uri) (STR(?target) AS ?text_value) 
-# (COUNT(*) AS ?effectif) 
 WHERE {
 SELECT DISTINCT ?o1 ?target 
 WHERE { 
