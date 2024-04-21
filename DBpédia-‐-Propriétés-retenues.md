@@ -27,6 +27,31 @@ ORDER BY ?birthYear
 }
 ```
 
+## Nationalité - Code nettoyé 
+
+``` 
+SELECT DISTINCT (?o1 AS ?subject_uri) ?text_value
+WHERE {
+SELECT DISTINCT ?o1 ?text_value
+WHERE {
+{
+{dbr:List_of_astronauts_by_year_of_selection ?p ?o1.}
+UNION
+{?o1 ?p dbr:Astronauts.}
+UNION
+{?o1 ?p dbr:cosmonauts.}
+}
+?o1 a dbo:Person;
+dbp:birthDate | dbo:birthDate ?birthDate;
+dbo:nationality ?target.
+?target rdfs:label ?text_value
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+FILTER ( lang(?text_value) = "en" )
+}
+ORDER BY ?birthYear
+}
+```
+
 ## Missions
 
 ```
