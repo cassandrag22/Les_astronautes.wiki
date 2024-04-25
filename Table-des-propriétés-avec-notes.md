@@ -63,7 +63,7 @@
   <tr>
     <td><a href="http://dbpedia.org/ontology/mission">http://dbpedia.org/ontology/mission</a></td>
     <td><pre>2194</pre></td>
-    <td><pre> Missions effectuées par les astronautes    </pre></td>
+    <td><pre> Mission effectuée    </pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/ontology/birthPlace">http://dbpedia.org/ontology/birthPlace</a></td>
@@ -93,7 +93,7 @@
   <tr>
     <td><a href="http://dbpedia.org/property/mission">http://dbpedia.org/property/mission</a></td>
     <td><pre>1224</pre></td>
-    <td><pre>     </pre></td>
+    <td><pre>  Mission effectée   </pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/property/name">http://dbpedia.org/property/name</a></td>
@@ -103,7 +103,7 @@
   <tr>
     <td><a href="http://dbpedia.org/property/birthDate">http://dbpedia.org/property/birthDate</a></td>
     <td><pre>1009</pre></td>
-    <td><pre>     </pre></td>
+    <td><pre> Date de naissance    </pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/ontology/wikiPageLength">http://dbpedia.org/ontology/wikiPageLength</a></td>
@@ -133,7 +133,7 @@
   <tr>
     <td><a href="http://dbpedia.org/ontology/birthDate">http://dbpedia.org/ontology/birthDate</a></td>
     <td><pre>996</pre></td>
-    <td><pre>     </pre></td>
+    <td><pre> Date de naissance    </pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/ontology/thumbnail">http://dbpedia.org/ontology/thumbnail</a></td>
@@ -148,22 +148,22 @@
   <tr>
     <td><a href="http://dbpedia.org/ontology/almaMater">http://dbpedia.org/ontology/almaMater</a></td>
     <td><pre>892</pre></td>
-    <td><pre>     </pre></td>
+    <td><pre>  Ecoles    </pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/property/almaMater">http://dbpedia.org/property/almaMater</a></td>
     <td><pre>884</pre></td>
-    <td><pre>     </pre></td>
+    <td><pre> Ecoles    </pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/property/selection">http://dbpedia.org/property/selection</a></td>
     <td><pre>858</pre></td>
-    <td><pre>     </pre></td>
+    <td><pre> Année de sélection    </pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/ontology/selection">http://dbpedia.org/ontology/selection</a></td>
     <td><pre>840</pre></td>
-    <td><pre>     </pre></td>
+    <td><pre> Année de sélection    </pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/property/rank">http://dbpedia.org/property/rank</a></td>
