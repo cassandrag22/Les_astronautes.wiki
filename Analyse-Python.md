@@ -3,6 +3,7 @@
 Cette analyse a été faite à partir des données récoltées sur DBpédia, ce n'est donc pas une analyse exhaustive. 
 
 
+
 ![Nationalité graphique](https://github.com/user-attachments/assets/09c554af-4e50-4d4f-bc2c-842514df6458)
 
 
