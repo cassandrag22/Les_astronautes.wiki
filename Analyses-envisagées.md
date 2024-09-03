@@ -1,4 +1,4 @@
-# Questions auxquelles j'aurais voulu répondre avec des analyses bivariées
+# Questions auxquelles j'aurais voulu répondre 
 * Existe-t-il une corrélation entre les nationalités des astronautes et leur travail antérieur à astronautes ? 
 * Est-ce qu'il y a une corrélation entre le parcours professionnel et le nombre de vol effectué ?
 * Est-ce qu'il y a une corrélation entre l'âge lors du recrutement et le nombre de vol effectué ?
