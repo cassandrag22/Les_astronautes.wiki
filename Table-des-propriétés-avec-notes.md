@@ -78,7 +78,7 @@
   <tr>
     <td><a href="http://dbpedia.org/property/occupation">http://dbpedia.org/property/occupation</a></td>
     <td><pre>1287</pre></td>
-    <td><pre> Occupation de l'astronaute    </pre></td>
+    <td><pre> Travail de l'astronaute    </pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/property/type">http://dbpedia.org/property/type</a></td>
@@ -88,7 +88,7 @@
   <tr>
     <td><a href="http://dbpedia.org/ontology/occupation">http://dbpedia.org/ontology/occupation</a></td>
     <td><pre>1250</pre></td>
-    <td><pre> Occupation de l'atronaute    </pre></td>
+    <td><pre> Travail de l'atronaute    </pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/property/mission">http://dbpedia.org/property/mission</a></td>
