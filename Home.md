@@ -30,3 +30,4 @@ Ce dépôt regroupe toutes les informations concernant les astronautes afin de c
 * [Analyse Python : distribution des naissances par années selon les nationalités](https://github.com/cassandrag22/Les_astronautes/wiki/Analyse-Python-:-distribution-des-naissances-par-ann%C3%A9es-selon-les-nationalit%C3%A9s)
 * * [Carnet Python : nationalite_naissance](nationalite_naissance.ipynb)
 * * [Carnet Python : mapping](mapping.ipynb)
+* [Analyses envisagées](https://github.com/cassandrag22/Les_astronautes/wiki/Analyses-envisag%C3%A9es)
