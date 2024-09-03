@@ -13,3 +13,7 @@
 * Est-ce que le parcours professionnel à un impact sur le temps dans l'espace ? 
 * Est-ce que l'âge lors du recrutement à un impact sur le temps dans l'espace ? 
 * Est-ce que l'agence à un impact sur le temps dans l'espace ? 
+
+# Question utilisée lors de l'analyse
+
+* Quelle nationalité est la plus représentée chez les astronautes ?
