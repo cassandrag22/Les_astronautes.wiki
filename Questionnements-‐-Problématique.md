@@ -16,4 +16,4 @@
 
 # Question utilisée lors de l'analyse
 
-* Quelle nationalité est la plus représentée chez les astronautes ?
+* Quelle est la nationalité la plus représentée chez les astronautes ? 
