@@ -232,5 +232,31 @@ WHERE {
 }
 ORDER BY ?birthYear
 ```
+## Temps dans l'espace en secondes
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT (?o1 AS ?subject_uri) (STR(?target) AS ?text_value) 
+WHERE {
+SELECT DISTINCT ?o1 ?target 
+WHERE { 
+    {
+        {dbr:List_of_astronauts_by_year_of_selection ?p ?o1.}
+  UNION
+        {?o1 ?p dbr:Astronauts.}
+  UNION
+        {?o1 ?p dbr:cosmonauts.} 
+    }
+    ?o1 a dbo:Person;
+    dbp:birthDate | dbo:birthDate ?birthDate;
+    dbp:spaceTime| dbo:spaceTime ?target.
+    BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+        }
+ORDER BY ?birthYear
+}
+```
 
 
