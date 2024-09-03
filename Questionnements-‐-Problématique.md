@@ -17,3 +17,4 @@
 # Questions utilisées pour l'analyse
 
 * Quelle est la nationalité la plus représentée chez les astronautes ? 
+* Existe-t-il une corrélation entre la nationalité des astronautes et leur profession antérieure ?
