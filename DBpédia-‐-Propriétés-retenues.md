@@ -184,9 +184,6 @@ WHERE {
 ORDER BY ?birthYear
 }
 ```
-## 
-
-```
 
 ## Nom / Prénom / Année de naissance / Nationalité / Genre
 
@@ -234,5 +231,6 @@ WHERE {
   FILTER (LANG(?label) = 'en')
 }
 ORDER BY ?birthYear
-
 ```
+
+
