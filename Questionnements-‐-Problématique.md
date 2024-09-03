@@ -14,6 +14,6 @@
 * Est-ce que l'âge lors du recrutement à un impact sur le temps dans l'espace ? 
 * Est-ce que l'agence à un impact sur le temps dans l'espace ? 
 
-# Question utilisée lors de l'analyse
+# Questions utilisées pour l'analyse
 
 * Quelle est la nationalité la plus représentée chez les astronautes ? 
