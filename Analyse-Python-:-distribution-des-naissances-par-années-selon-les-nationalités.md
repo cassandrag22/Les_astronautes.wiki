@@ -1,4 +1,6 @@
-Dans ce carnet, j'ai voulu voir le nombre de naissance par années suivant les nationalités. 
+Dans ces carnets, j'ai voulu voir le nombre de naissance par années suivant les nationalités. 
+* [Carnet Python : nationalite_naissance](nationalite_naissance.ipynb)
+* [Carnet Python : mapping](mapping.ipynb)
 
 # Premier graphique
 
