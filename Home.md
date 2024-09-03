@@ -23,10 +23,10 @@ Ce dépôt regroupe toutes les informations concernant les astronautes afin de c
 
 ### Analyses Python
 
-> [Analyse Python : Nationalité la plus représentée](https://github.com/cassandrag22/Les_astronautes/wiki/Analyse-Python-:-Nationalit%C3%A9-la-plus-repr%C3%A9sent%C3%A9e)
-* [Carnet Python : Nationalité](Nationalité.ipynb)
-> [Analyse Python : distribution des naissances](https://github.com/cassandrag22/Les_astronautes/wiki/Analyse-Python-:-distribution-des-naissances)
-* [Carnet Python : naissance](naissance.ipynb) 
-> [Analyse Python : distribution des naissances par années selon les nationalités](https://github.com/cassandrag22/Les_astronautes/wiki/Analyse-Python-:-distribution-des-naissances-par-ann%C3%A9es-selon-les-nationalit%C3%A9s)
-* [Carnet Python : nationalite_naissance](nationalite_naissance.ipynb)
-* [Carnet Python : mapping](mapping.ipynb)
+* [Analyse Python : Nationalité la plus représentée](https://github.com/cassandrag22/Les_astronautes/wiki/Analyse-Python-:-Nationalit%C3%A9-la-plus-repr%C3%A9sent%C3%A9e)
+* * [Carnet Python : Nationalité](Nationalité.ipynb)
+* [Analyse Python : distribution des naissances](https://github.com/cassandrag22/Les_astronautes/wiki/Analyse-Python-:-distribution-des-naissances)
+* * [Carnet Python : naissance](naissance.ipynb) 
+* [Analyse Python : distribution des naissances par années selon les nationalités](https://github.com/cassandrag22/Les_astronautes/wiki/Analyse-Python-:-distribution-des-naissances-par-ann%C3%A9es-selon-les-nationalit%C3%A9s)
+* * [Carnet Python : nationalite_naissance](nationalite_naissance.ipynb)
+* * [Carnet Python : mapping](mapping.ipynb)
