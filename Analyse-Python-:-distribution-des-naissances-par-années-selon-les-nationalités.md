@@ -20,6 +20,6 @@ Dans ce deuxième graphique, j'ai fait un mapping par continents géographique a
 Dans ce troisième graphique, j'ai retiré la catégorie "Autres" qui représente les individus où malheureusement je n'ai pas de données.
 ![sans autres](https://github.com/user-attachments/assets/025c0e0a-4540-4333-9c98-7f30f544a1ac)
 
-#Analyse
+# Analyse
 Nous voyons clairement que les Américains sont les plus nombreux suivis par les Russes. Nous pouvons nous reposer la question sur la Guerre froide mais également par le fait que les agences spatiales sont peu nombreuses et se trouvent justement dans les pays qui sont le plus présent. On retrouve la Nasa en Amérique avec l'apparition de Space X également; l'ESA en Europe, ROSCOSMOS en Russie.
 
