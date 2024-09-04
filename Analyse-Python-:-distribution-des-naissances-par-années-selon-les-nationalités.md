@@ -1,6 +1,6 @@
 Dans ces carnets, j'ai voulu voir le nombre de naissance par années suivant les nationalités. 
-* [Carnet Python : nationalite_naissance](nationalite_naissance.ipynb)
-* [Carnet Python : mapping](mapping.ipynb)
+* [Carnet Python : nationalite_naissance](https://github.com/cassandrag22/Les_astronautes/blob/main/nationalite_naissance.ipynb)
+* [Carnet Python : mapping](https://github.com/cassandrag22/Les_astronautes/blob/main/mapping.ipynb)
 
 # Premier graphique
 
