@@ -5,6 +5,7 @@ Cette page contient les commentaires des classes.
 ## Personne
 Regroupe tous les astronautes 
 
+
 ## Agence 
 Regroupe le nom et le siège social des agences spatiales 
 
@@ -15,13 +16,13 @@ Regroupe tous les lieux
 Regroupe tous les types d'organisations ou d'institutions 
 
 ## Mission
-Regroupe tous les types de missions ainsi que leur durée
+Regroupe toutes les missions 
 
 ## Formation 
-Regroupe toutes les formations des astronautes 
+Regroupe toutes les formations des astronautes (les études qu'ils ont fait)
 
 ## Profession
-Regroupe toutes les professions (actuelles et antérieures) des astronautes
+Regroupe toutes les professions autre qu'astronautes des individus
 
 ## Exerce
 Relation entre la table personne et profession 
