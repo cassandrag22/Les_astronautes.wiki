@@ -1,5 +1,5 @@
 # Question : Quelle est la nationalité la plus représentée chez les astronautes ?
-* [Carnet Python : Nationalité](Nationalité.ipynb)
+* [Carnet Python : Nationalité](https://github.com/cassandrag22/Les_astronautes/blob/main/Nationalit%C3%A9.ipynb)
 
 Cette analyse a été faite à partir des données récoltées sur DBpédia, ce n'est donc pas une analyse exhaustive. 
 
